@@ -1,0 +1,73 @@
+.auth-side {
+  background:
+    linear-gradient(110deg, rgb(18 63 48 / 90%), rgb(18 63 48 / 61%)),
+    url('/kisii-library.jpg') center 46% / cover no-repeat;
+}
+
+.status-offline {
+  color: #b96156;
+}
+
+.status-offline .status-dot {
+  background: #d4685c;
+}
+
+@media (max-width: 900px) {
+  .auth-layout {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  }
+
+  .auth-side {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .auth-main {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+@media (max-width: 620px) {
+  .auth-side {
+    display: flex;
+    min-height: 210px;
+    padding: 22px 24px;
+  }
+
+  .auth-side::after {
+    display: none;
+  }
+
+  .auth-copy {
+    max-width: 100%;
+    margin: 20px 0 0;
+    padding: 0;
+  }
+
+  .auth-copy h1 {
+    margin: 9px 0 6px;
+    font-size: clamp(23px, 6vw, 32px);
+    letter-spacing: -1px;
+  }
+
+  .auth-copy > p {
+    max-width: 420px;
+    margin: 0;
+    font-size: 10px;
+    line-height: 1.55;
+  }
+
+  .auth-stat-row,
+  .auth-side-foot {
+    display: none;
+  }
+
+  .auth-main {
+    min-height: calc(100vh - 210px);
+  }
+
+  .mobile-brand {
+    margin-bottom: 30px;
+  }
+}
